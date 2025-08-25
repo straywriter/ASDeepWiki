@@ -1,0 +1,173 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="..\stylesheetsamplebc4.css">
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/10/16 1:09:13<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; Differences, With Context &nbsp;
+<br>
+Left file: D:\UnrealEngine\UEAngelscript\Engine\Source\Runtime\CoreUObject\Private\UObject\MetaData.cpp &nbsp;
+<br>
+Right file: D:\UnrealEngine\UE54\Engine\Source\Runtime\CoreUObject\Private\UObject\MetaData.cpp &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// First get the source map</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// First get the source map</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">TMap</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FName</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FString</span><span class="TextSegElementOperator">&gt;*</span> <span class="TextSegElementIdentifier">SourceMap</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetMapForObject</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">SourceObject</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">TMap</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FName</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FString</span><span class="TextSegElementOperator">&gt;*</span> <span class="TextSegElementIdentifier">SourceMap</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetMapForObject</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">SourceObject</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">SourceMap</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">SourceMap</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Then get the metadata for the destination</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Then get the metadata for the destination</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UPackage</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">DestPackage</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">DestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOutermost</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UPackage</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">DestPackage</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">DestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOutermost</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">check</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestPackage</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">check</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestPackage</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UMetaData</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">DestMetadata</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">DestPackage</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetMetaData</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UMetaData</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">DestMetadata</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">DestPackage</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetMetaData</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">check</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestMetadata</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">check</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestMetadata</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegInsigDiff">// HAZE FIX (PG/LV): Mapping for DestObject can be created at the line above if they are in the same package</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegInsigDiff">// so we need to get a new pointer to the map</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">DestMetadata</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">ObjectMetaDataMap</span><span class="TextSegSigDiff">.</span><span class="TextSegSigDiff">FindOrAdd</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">DestObject</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">SourceMap</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">GetMapForObject</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">SourceObject</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Iterate through source map, setting each key/value pair in the destination</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Iterate through source map, setting each key/value pair in the destination</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">for</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementKeyword">auto</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">It</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">SourceMap</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">for</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementKeyword">auto</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">It</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">SourceMap</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">DestMetadata</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">SetValue</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestObject</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">It</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Key</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ToString</span><span class="TextSegElementOperator">(),</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">It</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Value</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">DestMetadata</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">SetValue</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">DestObject</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">It</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Key</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ToString</span><span class="TextSegElementOperator">(),</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">It</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Value</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">/**</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">/**</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* Removes any metadata entries that are to objects not inside the same package as this UMetaData object.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* Removes any metadata entries that are to objects not inside the same package as this UMetaData object.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;*/</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;*/</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">UMetaData</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RemoveMetaDataOutsidePackage</span><span class="TextSegElementOperator">()</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">UMetaData</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RemoveMetaDataOutsidePackage</span><span class="TextSegElementOperator">()</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>

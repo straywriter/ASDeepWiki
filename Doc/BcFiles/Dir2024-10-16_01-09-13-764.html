@@ -1,0 +1,504 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="..\stylesheetsamplebc4.css">
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/10/16 1:09:13<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; Differences, With Context &nbsp;
+<br>
+Left file: D:\UnrealEngine\UEAngelscript\Engine\Source\Runtime\CoreUObject\Private\Blueprint\BlueprintSupport.cpp &nbsp;
+<br>
+Right file: D:\UnrealEngine\UE54\Engine\Source\Runtime\CoreUObject\Private\Blueprint\BlueprintSupport.cpp &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FBlueprintSupport</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">IsInBlueprintPackage</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">LoadedObj</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FBlueprintSupport</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">IsInBlueprintPackage</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">LoadedObj</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bHasBlueprintClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bHasBlueprintClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UPackage</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Pkg</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">LoadedObj</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOutermost</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UPackage</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Pkg</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">LoadedObj</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOutermost</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Pkg</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">!</span><span class="TextSegElementIdentifier">Pkg</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyPackageFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">PKG_CompiledIn</span><span class="TextSegElementOperator">))</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Pkg</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">!</span><span class="TextSegElementIdentifier">Pkg</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyPackageFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">PKG_CompiledIn</span><span class="TextSegElementOperator">))</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span>&nbsp; &nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span>&nbsp; &nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">ForEachObjectWithOuterBreakable</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Pkg</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">[&amp;</span><span class="TextSegElementIdentifier">bHasBlueprintClass</span><span class="TextSegElementOperator">](</span><span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PkgObj</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">ForEachObjectWithOuterBreakable</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Pkg</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">[&amp;</span><span class="TextSegElementIdentifier">bHasBlueprintClass</span><span class="TextSegElementOperator">](</span><span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PkgObj</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PkgClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Cast</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">PkgObj</span><span class="TextSegElementOperator">))</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PkgClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Cast</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">PkgObj</span><span class="TextSegElementOperator">))</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// AS FIX(LV): Script classes have the compiled from blueprint flag but are not blueprints for the purpose of this check</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; bHasBlueprintClass = PkgClass &amp;&amp; PkgClass-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint)<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">!</span><span class="TextSegSigDiff">PkgClass</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">bIsScriptClass</span>;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; bHasBlueprintClass = PkgClass &amp;&amp; PkgClass-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint);</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END AS FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementComment">// break</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementComment">// break</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">},</span> <span class="TextSegElementComment">/*bIncludeNestedObjects =*/</span><span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">},</span> <span class="TextSegElementComment">/*bIncludeNestedObjects =*/</span><span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementIdentifier">bHasBlueprintClass</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementIdentifier">bHasBlueprintClass</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">TArray</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FBlueprintWarningDeclaration</span><span class="TextSegElementOperator">&gt;</span> <span class="TextSegElementIdentifier">BlueprintWarnings</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">TArray</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FBlueprintWarningDeclaration</span><span class="TextSegElementOperator">&gt;</span> <span class="TextSegElementIdentifier">BlueprintWarnings</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame"><span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">TSet</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FName</span><span class="TextSegElementOperator">&gt;</span> <span class="TextSegElementIdentifier">BlueprintWarningsToTreatAsError</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">TSet</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FName</span><span class="TextSegElementOperator">&gt;</span> <span class="TextSegElementIdentifier">BlueprintWarningsToTreatAsError</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionGap"><td colspan="3">&nbsp;</td></tr>
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementComment">/*******************************************************************************</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementComment">/*******************************************************************************</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* UObject</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* UObject</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;******************************************************************************/</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;******************************************************************************/</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">IsInBlueprint</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementKeyword">const</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">IsInBlueprint</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementKeyword">const</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Exclude blueprint classes as they may be regenerated at any time</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Exclude blueprint classes as they may be regenerated at any time</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Need to exclude classes, CDOs, and their subobjects</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Need to exclude classes, CDOs, and their subobjects</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">TestObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">TestObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">while</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">while</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UClass</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">ClassObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">dynamic_cast</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*&gt;(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UClass</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementIdentifier">ClassObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">dynamic_cast</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*&gt;(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// AS FIX(LV): Script classes have the compiled from blueprint flag but are not blueprints for the purpose of this check</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; if (ClassObject &amp;&amp; ClassObject-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint)<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">!</span><span class="TextSegSigDiff">ClassObject</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">bIsScriptClass</span>)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; if (ClassObject &amp;&amp; ClassObject-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint))</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">RF_ClassDefaultObject</span><span class="TextSegElementOperator">)</span>&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">RF_ClassDefaultObject</span><span class="TextSegElementOperator">)</span>&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()</span>&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()</span>&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &amp;&amp; TestObject-&gt;GetClass()-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint)</td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &amp;&amp; TestObject-&gt;GetClass()-&gt;HasAnyClassFlags(CLASS_CompiledFromBlueprint)<span class="TextSegSigDiff">)</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">!</span><span class="TextSegSigDiff">TestObject</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">GetClass</span><span class="TextSegSigDiff">()-&gt;</span><span class="TextSegSigDiff">bIsScriptClass</span><span class="TextSegSigDiff">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END AS FIX</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">TestObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOuter</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">TestObject</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">TestObject</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOuter</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">DestroyNonNativeProperties</span><span class="TextSegElementOperator">()</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">DestroyNonNativeProperties</span><span class="TextSegElementOperator">()</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Destroy properties that won't be destroyed by the native destructor</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Destroy properties that won't be destroyed by the native destructor</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">DestroyPersistentUberGraphFrame</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">DestroyPersistentUberGraphFrame</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">for</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">P</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">DestructorLink</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementIdentifier">P</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">DestructorLinkNext</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">for</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">P</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">DestructorLink</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">;</span> <span class="TextSegElementIdentifier">P</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">DestructorLinkNext</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">DestroyValue_InContainer</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">P</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">DestroyValue_InContainer</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// HAZE FIX(LV): Runtime generated classes (angelscript)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegInsigDiff">// TODO: This can probably be done more efficiently somehow</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">auto</span><span class="TextSegSigDiff">*</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Parent</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">GetClass</span><span class="TextSegSigDiff">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">if</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">Parent</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">ScriptTypePtr</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">!=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">nullptr</span><span class="TextSegSigDiff">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">while</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">Parent</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">!=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">nullptr</span><span class="TextSegSigDiff">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">if</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">Parent</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">bIsScriptClass</span><span class="TextSegSigDiff">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">Parent</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">RuntimeDestroyObject</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">this</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">break</span><span class="TextSegSigDiff">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">Parent</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Parent</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">GetSuperClass</span><span class="TextSegSigDiff">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">/*******************************************************************************</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">/*******************************************************************************</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* FObjectInitializer</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* FObjectInitializer</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;******************************************************************************/</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;******************************************************************************/</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FObjectInitializer</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">InitNonNativeProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Data</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FObjectInitializer</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">InitNonNativeProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UObject</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Data</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOwnerClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">HasAnyClassFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CLASS_Native</span> <span class="TextSegElementOperator">|</span> <span class="TextSegElementIdentifier">CLASS_Intrinsic</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementComment">// if this property belongs to a native class, it was already initialized by the class constructor</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOwnerClass</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">HasAnyClassFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CLASS_Native</span> <span class="TextSegElementOperator">|</span> <span class="TextSegElementIdentifier">CLASS_Intrinsic</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementComment">// if this property belongs to a native class, it was already initialized by the class constructor</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyPropertyFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CPF_ZeroConstructor</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementComment">// this stuff is already zero</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasAnyPropertyFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CPF_ZeroConstructor</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementComment">// this stuff is already zero</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>

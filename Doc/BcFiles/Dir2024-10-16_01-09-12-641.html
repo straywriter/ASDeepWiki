@@ -1,0 +1,173 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="..\stylesheetsamplebc4.css">
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/10/16 1:09:12<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; Differences, With Context &nbsp;
+<br>
+Left file: D:\UnrealEngine\UEAngelscript\Engine\Source\Editor\BlueprintGraph\Private\BlueprintNodeStatics.cpp &nbsp;
+<br>
+Right file: D:\UnrealEngine\UE54\Engine\Source\Editor\BlueprintGraph\Private\BlueprintNodeStatics.cpp &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Create the self pin</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// Create the self pin</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">CastChecked</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">FirstDeclaredFunction</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOuter</span><span class="TextSegElementOperator">());</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">CastChecked</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">FirstDeclaredFunction</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetOuter</span><span class="TextSegElementOperator">());</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// we don't want blueprint-function target pins to be formed from the</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// we don't want blueprint-function target pins to be formed from the</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// skeleton class (otherwise, they could be incompatible with other pins</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// skeleton class (otherwise, they could be incompatible with other pins</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// that represent the same type)... this here could lead to a compiler&nbsp;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// that represent the same type)... this here could lead to a compiler&nbsp;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// warning (the GeneratedClass could not have the function yet), but in</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// warning (the GeneratedClass could not have the function yet), but in</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// that, the user would be reminded to compile the other blueprint</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// that, the user would be reminded to compile the other blueprint</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">ClassGeneratedBy</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">ClassGeneratedBy</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetAuthoritativeClass</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetAuthoritativeClass</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// AS FIX(LV): Make sure we pick the superclass that has been reloaded</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">else</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">FunctionClass</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">FunctionClass</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">GetMostUpToDateClass</span><span class="TextSegSigDiff">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END AS FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UEdGraphPin</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">NULL</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">UEdGraphPin</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">NULL</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetBlueprint</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">GeneratedClass</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetBlueprint</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">GeneratedClass</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// This means the function is defined within the blueprint, so the pin should be a true &quot;self&quot; pin</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// This means the function is defined within the blueprint, so the pin should be a true &quot;self&quot; pin</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">CreatePin</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EGPD_Input</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PC_Object</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PSC_Self</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">nullptr</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PN_Self</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">CreatePin</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EGPD_Input</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PC_Object</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PSC_Self</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">nullptr</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PN_Self</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">IsChildOf</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UInterface</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">StaticClass</span><span class="TextSegElementOperator">()))</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">IsChildOf</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">UInterface</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">StaticClass</span><span class="TextSegElementOperator">()))</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">CreatePin</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EGPD_Input</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PC_Interface</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PN_Self</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SelfPin</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">Node</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">CreatePin</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EGPD_Input</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PC_Interface</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FunctionClass</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">UEdGraphSchema_K2</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">PN_Self</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">else</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">else</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>

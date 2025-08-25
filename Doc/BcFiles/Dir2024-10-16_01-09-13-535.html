@@ -1,0 +1,248 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="..\stylesheetsamplebc4.css">
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/10/16 1:09:13<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; Differences, With Context &nbsp;
+<br>
+Left file: D:\UnrealEngine\UEAngelscript\Engine\Source\Editor\UnrealEd\Public\Kismet2\KismetReinstanceUtilities.h &nbsp;
+<br>
+Right file: D:\UnrealEngine\UE54\Engine\Source\Editor\UnrealEd\Public\Kismet2\KismetReinstanceUtilities.h &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Disabled by default since this can increase search cost, because this</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Disabled by default since this can increase search cost, because this</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * effectively means replacement will require us to do a referencer search</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * effectively means replacement will require us to do a referencer search</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * for at least one instance of every remapped class (i.e. - the CDO). In</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * for at least one instance of every remapped class (i.e. - the CDO). In</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * most cases (e.g. load time), incurring this cost is unnecessary because</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * most cases (e.g. load time), incurring this cost is unnecessary because</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * the CDO is not expected to be referenced outside of its own class type,</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * the CDO is not expected to be referenced outside of its own class type,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * so we treat it as an opt-in behavior rather than enabling it by default.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * so we treat it as an opt-in behavior rather than enabling it by default.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; *&nbsp;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; *&nbsp;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Note: This flag is implied to be 'true' if 'OriginalCDO' is non-NULL. In</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Note: This flag is implied to be 'true' if 'OriginalCDO' is non-NULL. In</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * that case, the value of this flag will not be used in order to maintain</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * that case, the value of this flag will not be used in order to maintain</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * backwards-compatibility with existing code paths.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * backwards-compatibility with existing code paths.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bReplaceReferencesToOldCDOs</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bReplaceReferencesToOldCDOs</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp;</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// AS FIX(LV): Allow replacing class references during ReparentHierarchies</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">bool</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">bReplaceClassReferences</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">false</span><span class="TextSegSigDiff">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END AS FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementOperator">};</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">};</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UE_DEPRECATED</span><span class="TextSegElementOperator">(</span><span class="TextSegElementNumber">5.2</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementString">&quot;This type is no longer in use.&quot;</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementIdentifier">FBatchReplaceInstancesOfClassParameters</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UE_DEPRECATED</span><span class="TextSegElementOperator">(</span><span class="TextSegElementNumber">5.2</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementString">&quot;This type is no longer in use.&quot;</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementIdentifier">FBatchReplaceInstancesOfClassParameters</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bArchetypesAreUpToDate</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bArchetypesAreUpToDate</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">/**</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">/**</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Blueprints reuses its UClass* from compile to compile, but it's more</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Blueprints reuses its UClass* from compile to compile, but it's more</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * intuitive to just replace a UClass* with a new instance (e.g. from a</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * intuitive to just replace a UClass* with a new instance (e.g. from a</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * package reload). This flag tells the reinstancer to replace references</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * package reload). This flag tells the reinstancer to replace references</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * to old classes with references to new classes.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * to old classes with references to new classes.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bReplaceReferencesToOldClasses</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bReplaceReferencesToOldClasses</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// AS FIX(LV): Allow replacing class references during ReparentHierarchies</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">bool</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">bReplaceClassReferences</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">false</span><span class="TextSegSigDiff">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END AS FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementOperator">};</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">};</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">class</span> <span class="TextSegElementIdentifier">FBlueprintCompileReinstancer</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementKeyword">public</span> <span class="TextSegElementIdentifier">TSharedFromThis</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FBlueprintCompileReinstancer</span><span class="TextSegElementOperator">&gt;,</span> <span class="TextSegElementKeyword">public</span> <span class="TextSegElementIdentifier">FGCObject</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">class</span> <span class="TextSegElementIdentifier">FBlueprintCompileReinstancer</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementKeyword">public</span> <span class="TextSegElementIdentifier">TSharedFromThis</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FBlueprintCompileReinstancer</span><span class="TextSegElementOperator">&gt;,</span> <span class="TextSegElementKeyword">public</span> <span class="TextSegElementIdentifier">FGCObject</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">protected</span><span class="TextSegElementOperator">:</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">protected</span><span class="TextSegElementOperator">:</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">friend</span> <span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">FBlueprintCompilationManagerImpl</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">friend</span> <span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">FBlueprintCompilationManagerImpl</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">friend</span> <span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">FReinstancingJob</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">friend</span> <span class="TextSegElementKeyword">struct</span> <span class="TextSegElementIdentifier">FReinstancingJob</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">TSet</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">TWeakObjectPtr</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UBlueprint</span><span class="TextSegElementOperator">&gt;&gt;</span> <span class="TextSegElementIdentifier">CompiledBlueprintsToSave</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">TSet</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">TWeakObjectPtr</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">UBlueprint</span><span class="TextSegElementOperator">&gt;&gt;</span> <span class="TextSegElementIdentifier">CompiledBlueprintsToSave</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">HotReloadedOldClass</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">HotReloadedOldClass</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">HotReloadedNewClass</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementIdentifier">UNREALED_API</span> <span class="TextSegElementIdentifier">UClass</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">HotReloadedNewClass</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>

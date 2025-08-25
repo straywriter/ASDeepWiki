@@ -1,0 +1,727 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="..\stylesheetsamplebc4.css">
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 2024/10/16 1:09:13<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; Differences, With Context &nbsp;
+<br>
+Left file: D:\UnrealEngine\UEAngelscript\Engine\Source\Editor\PropertyEditor\Private\PropertyNode.cpp &nbsp;
+<br>
+Right file: D:\UnrealEngine\UE54\Engine\Source\Editor\PropertyEditor\Private\PropertyNode.cpp &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// true if the property can be expanded into the property window; that is, instead of seeing</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// true if the property can be expanded into the property window; that is, instead of seeing</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// a pointer to the object, you see the object's properties.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// a pointer to the object, you see the object's properties.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;EditInline&quot;</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;EditInline&quot;</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_ShowInnerProperties</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;ShowInnerProperties&quot;</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_ShowInnerProperties</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;ShowInnerProperties&quot;</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_NoEditInline</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;NoEditInline&quot;</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_NoEditInline</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;NoEditInline&quot;</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// we are EditInlineNew if this property has the flag, or if inside a container that has the flag.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// we are EditInlineNew if this property has the flag, or if inside a container that has the flag.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bIsEditInlineNew</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GotReadAddresses</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">bIsObjectOrInterface</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">!</span><span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_NoEditInline</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">&amp;&amp;</span>&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bIsEditInlineNew</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GotReadAddresses</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">bIsObjectOrInterface</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">!</span><span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_NoEditInline</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">&amp;&amp;</span>&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">||</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bIsInsideContainer</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">OwnerProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">)));</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">||</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bIsInsideContainer</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">OwnerProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_EditInline</span><span class="TextSegElementOperator">)));</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bShowInnerObjectProperties</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">bIsObjectOrInterface</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_ShowInnerProperties</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bShowInnerObjectProperties</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">bIsObjectOrInterface</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">MyProperty</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_ShowInnerProperties</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegInsigDiff">// HAZE FIX(LV): Implement EditInlineDefaults</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">static</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">const</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">FName</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Name_EditInlineDefaults</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">&quot;EditInlineDefaults&quot;</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">bIsEditInlineNew</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">|=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">InitParams</span><span class="TextSegSigDiff">.</span><span class="TextSegSigDiff">bCreateDisableEditOnInstanceNodes</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">bIsObjectOrInterface</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">GotReadAddresses</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">MyProperty</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">HasMetaData</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">Name_EditInlineDefaults</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bIsEditInlineNew</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bIsEditInlineNew</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">EditInlineNew</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">EditInlineNew</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bShowInnerObjectProperties</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">else</span> <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">bShowInnerObjectProperties</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">ShowInnerObjectProperties</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">ShowInnerObjectProperties</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">//Get the property max child depth</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">//Get the property max child depth</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_MaxPropertyDepth</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;MaxPropertyDepth&quot;</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">static</span> <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FName</span> <span class="TextSegElementIdentifier">Name_MaxPropertyDepth</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;MaxPropertyDepth&quot;</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_MaxPropertyDepth</span><span class="TextSegElementOperator">))</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">Name_MaxPropertyDepth</span><span class="TextSegElementOperator">))</span></td>
+</tr>
+<tr class="SectionGap"><td colspan="3">&nbsp;</td></tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// We require validation if our parent also needs validation (if an array parent was resized all the addresses of children are invalid)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// We require validation if our parent also needs validation (if an array parent was resized all the addresses of children are invalid)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">HasNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RequiresValidation</span><span class="TextSegElementOperator">));</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">HasNodeFlags</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RequiresValidation</span><span class="TextSegElementOperator">));</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// We require validation is we are on a structure node (the value of the structure may change externally, which invalidates the addresses).</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementComment">// We require validation is we are on a structure node (the value of the structure may change externally, which invalidates the addresses).</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FComplexPropertyNode</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">ComplexParent</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">?</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">AsComplexNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementIdentifier">nullptr</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">FComplexPropertyNode</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">ComplexParent</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">?</span> <span class="TextSegElementIdentifier">GetParentNode</span><span class="TextSegElementOperator">()-&gt;</span><span class="TextSegElementIdentifier">AsComplexNode</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">:</span> <span class="TextSegElementIdentifier">nullptr</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementIdentifier">ComplexParent</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">ComplexParent</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetPropertyType</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementIdentifier">FComplexPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">EPT_StandaloneStructure</span><span class="TextSegElementOperator">;</span>&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementIdentifier">ComplexParent</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementIdentifier">ComplexParent</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">GetPropertyType</span><span class="TextSegElementOperator">()</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementIdentifier">FComplexPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">EPT_StandaloneStructure</span><span class="TextSegElementOperator">;</span>&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RequiresValidation</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">SetNodeFlags</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">EPropertyNodeFlags</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">RequiresValidation</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bRequiresValidation</span> <span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">InitExpansionFlags</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">InitExpansionFlags</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// HAZE FIX(LV): Runtime generated classes (angelscript)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">SetNodeFlags</span><span class="TextSegSigDiff">(</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">EPropertyNodeFlags</span><span class="TextSegSigDiff">::</span><span class="TextSegSigDiff">NoCacheAddress</span><span class="TextSegSigDiff">,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">MyProperty</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">MyProperty</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">HasAnyPropertyFlags</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">CPF_RuntimeGenerated</span><span class="TextSegSigDiff">)</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">InitParams</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllowChildren</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">InitParams</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllowChildren</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">RebuildChildren</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">RebuildChildren</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">PropertyPath</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">CreatePropertyPath</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">AsShared</span><span class="TextSegElementOperator">())-&gt;</span><span class="TextSegElementIdentifier">ToString</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">PropertyPath</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">CreatePropertyPath</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">AsShared</span><span class="TextSegElementOperator">())-&gt;</span><span class="TextSegElementIdentifier">ToString</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementIdentifier">namespace</span> <span class="TextSegElementIdentifier">FPropertyNodeUtils</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementIdentifier">namespace</span> <span class="TextSegElementIdentifier">FPropertyNodeUtils</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">GetExpandedItems</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">TSharedPtr</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">&gt;&amp;</span> <span class="TextSegElementIdentifier">InPropertyNode</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FStringPrefixTree</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutExpandedItems</span><span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">GetExpandedItems</span><span class="TextSegElementOperator">(</span><span class="TextSegElementKeyword">const</span> <span class="TextSegElementIdentifier">TSharedPtr</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">&gt;&amp;</span> <span class="TextSegElementIdentifier">InPropertyNode</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">FStringPrefixTree</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutExpandedItems</span><span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionGap"><td colspan="3">&nbsp;</td></tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementIdentifier">FReadAddressList</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">,</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementIdentifier">FReadAddressList</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bComparePropertyContents</span><span class="TextSegElementOperator">,</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bComparePropertyContents</span><span class="TextSegElementOperator">,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bObjectForceCompare</span><span class="TextSegElementOperator">,</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bObjectForceCompare</span><span class="TextSegElementOperator">,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bArrayPropertiesCanDifferInSize</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementKeyword">const</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bArrayPropertiesCanDifferInSize</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementKeyword">const</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">ParentNodeWeakPtr</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">IsValid</span><span class="TextSegElementOperator">())</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">ParentNodeWeakPtr</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">IsValid</span><span class="TextSegElementOperator">())</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// @todo PropertyEditor Nodes which require validation cannot be cached</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// @todo PropertyEditor Nodes which require validation cannot be cached</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// HAZE FIX(LV): Runtime generated classes (angelscript)</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; if( CachedReadAddresses.Num() &amp;&amp; !CachedReadAddresses.bRequiresCache &amp;&amp; !HasNodeFlags(EPropertyNodeFlags::RequiresValidation<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">|</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">EPropertyNodeFlags</span><span class="TextSegSigDiff">::</span><span class="TextSegSigDiff">NoCacheAddress</span>) )</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; if( CachedReadAddresses.Num() &amp;&amp; !CachedReadAddresses.bRequiresCache &amp;&amp; !HasNodeFlags(EPropertyNodeFlags::RequiresValidation) )</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllValuesTheSame</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllValuesTheSame</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Reset</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Reset</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bAllValuesTheSame</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetReadAddressUncached</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">InRequiresSingleSelection</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bComparePropertyContents</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bObjectForceCompare</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bArrayPropertiesCanDifferInSize</span> <span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bAllValuesTheSame</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetReadAddressUncached</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">InRequiresSingleSelection</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bComparePropertyContents</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bObjectForceCompare</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">bArrayPropertiesCanDifferInSize</span> <span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllValuesTheSame</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">bAllValuesTheSame</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bAllValuesTheSame</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">bAllValuesTheSame</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bRequiresCache</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">bRequiresCache</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionGap"><td colspan="3">&nbsp;</td></tr>
+<tr class="SectionBegin">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* fills in the OutAddresses array with the addresses of all of the available objects.</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* fills in the OutAddresses array with the addresses of all of the available objects.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* @param InItem&nbsp; &nbsp; &nbsp; &nbsp; The property to get objects from.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* @param InItem&nbsp; &nbsp; &nbsp; &nbsp; The property to get objects from.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* @param OutAddresses&nbsp; Storage array for all of the objects' addresses.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;* @param OutAddresses&nbsp; Storage array for all of the objects' addresses.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;*/</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;*/</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">GetReadAddress</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">FReadAddressList</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutAddresses</span> <span class="TextSegElementOperator">)</span> <span class="TextSegElementKeyword">const</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">FPropertyNode</span><span class="TextSegElementOperator">::</span><span class="TextSegElementIdentifier">GetReadAddress</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">FReadAddressList</span><span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">OutAddresses</span> <span class="TextSegElementOperator">)</span> <span class="TextSegElementKeyword">const</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">ParentNodeWeakPtr</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">IsValid</span><span class="TextSegElementOperator">())</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(!</span><span class="TextSegElementIdentifier">ParentNodeWeakPtr</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">IsValid</span><span class="TextSegElementOperator">())</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">false</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// @todo PropertyEditor Nodes which require validation cannot be cached</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">// @todo PropertyEditor Nodes which require validation cannot be cached</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// HAZE FIX(LV): Runtime generated classes (angelscript)</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; if( CachedReadAddresses.Num() &amp;&amp; !HasNodeFlags(EPropertyNodeFlags::RequiresValidation<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">|</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">EPropertyNodeFlags</span><span class="TextSegSigDiff">::</span><span class="TextSegSigDiff">NoCacheAddress</span>) )</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod">&nbsp;&nbsp;&nbsp; if( CachedReadAddresses.Num() &amp;&amp; !HasNodeFlags(EPropertyNodeFlags::RequiresValidation) )</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span> <span class="TextSegElementKeyword">true</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Reset</span><span class="TextSegElementOperator">();</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">Reset</span><span class="TextSegElementOperator">();</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bSuccess</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetReadAddressUncached</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">CachedReadAddresses</span> <span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">bool</span> <span class="TextSegElementIdentifier">bSuccess</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementIdentifier">GetReadAddressUncached</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementOperator">*</span><span class="TextSegElementKeyword">this</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">CachedReadAddresses</span> <span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">bSuccess</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">if</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">bSuccess</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">OutAddresses</span><span class="TextSegElementOperator">.</span><span class="TextSegElementIdentifier">ReadAddressListData</span> <span class="TextSegElementOperator">=</span> <span class="TextSegElementOperator">&amp;</span><span class="TextSegElementIdentifier">CachedReadAddresses</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionGap"><td colspan="3">&nbsp;</td></tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">/**</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementComment">/**</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Routes the processing to the appropriate method depending on the type of property.</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * Routes the processing to the appropriate method depending on the type of property.</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; *</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; *</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * @param&nbsp;&nbsp; Property&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; the property to process</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * @param&nbsp;&nbsp; Property&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; the property to process</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * @param&nbsp;&nbsp; PropertyValueAddress&nbsp; &nbsp; the address of the property's value</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; * @param&nbsp;&nbsp; PropertyValueAddress&nbsp; &nbsp; the address of the property's value</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame"><span class="TextSegElementComment">&nbsp;&nbsp; &nbsp; */</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">ProcessProperty</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">uint8</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementKeyword">void</span> <span class="TextSegElementIdentifier">ProcessProperty</span><span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">FProperty</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">,</span> <span class="TextSegElementIdentifier">uint8</span><span class="TextSegElementOperator">*</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">Property</span> <span class="TextSegElementOperator">!=</span> <span class="TextSegElementIdentifier">NULL</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">Property</span> <span class="TextSegElementOperator">!=</span> <span class="TextSegElementIdentifier">NULL</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bContainsEditInlineNew</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TEXT</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;EditInline&quot;</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">((</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">PropertyFlags</span> <span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">CPF_EditConst</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementNumber">0</span><span class="TextSegElementOperator">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementIdentifier">bContainsEditInlineNew</span> <span class="TextSegElementOperator">|=</span> <span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">HasMetaData</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">TEXT</span><span class="TextSegElementOperator">(</span><span class="TextSegElementString">&quot;EditInline&quot;</span><span class="TextSegElementOperator">))</span> <span class="TextSegElementOperator">&amp;&amp;</span> <span class="TextSegElementOperator">((</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">-&gt;</span><span class="TextSegElementIdentifier">PropertyFlags</span> <span class="TextSegElementOperator">&amp;</span> <span class="TextSegElementIdentifier">CPF_EditConst</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">==</span> <span class="TextSegElementNumber">0</span><span class="TextSegElementOperator">);</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegInsigDiff">// HAZE FIX(LV): Implement EditInlineDefaults</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">bContainsEditInlineNew</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">|=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Property</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">HasMetaData</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">TEXT</span><span class="TextSegSigDiff">(</span><span class="TextSegSigDiff">&quot;EditInlineDefaults&quot;</span><span class="TextSegSigDiff">))</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">((</span><span class="TextSegSigDiff">Property</span><span class="TextSegSigDiff">-&gt;</span><span class="TextSegSigDiff">PropertyFlags</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&amp;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">CPF_EditConst</span><span class="TextSegSigDiff">)</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">==</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">0</span><span class="TextSegSigDiff">);</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemInsigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegInsigDiff">// END HAZE FIX</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemInsigMod">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessObjectProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FObjectPropertyBase</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessObjectProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FObjectPropertyBase</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessStructProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FStructProperty</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessStructProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FStructProperty</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessInterfaceProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FInterfaceProperty</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">if</span> <span class="TextSegElementOperator">(</span> <span class="TextSegElementIdentifier">ProcessInterfaceProperty</span><span class="TextSegElementOperator">(</span><span class="TextSegElementIdentifier">CastField</span><span class="TextSegElementOperator">&lt;</span><span class="TextSegElementIdentifier">FInterfaceProperty</span><span class="TextSegElementOperator">&gt;(</span><span class="TextSegElementIdentifier">Property</span><span class="TextSegElementOperator">),</span> <span class="TextSegElementIdentifier">PropertyValueAddress</span><span class="TextSegElementOperator">)</span> <span class="TextSegElementOperator">)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementKeyword">return</span><span class="TextSegElementOperator">;</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <span class="TextSegElementOperator">}</span></td>
+</tr>
+</table>
+<br>
+</body>
+</html>
